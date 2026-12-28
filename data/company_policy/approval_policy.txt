@@ -1,0 +1,9 @@
+APPROVAL POLICY (FICTIONAL TRAINING DATA)
+=========================================
+1. Standard Approval
+- Trips within country limits (INR 2,000 in India; USD 75 in the US) do not require pre-approval for eligible Full-Time employees.
+
+2. Escalated Approval
+- Trips exceeding standard limits require manager approval.
+- Late-night rides exceeding the standard limit require both a valid business reason and manager sign-off.
+- Approval requests must be submitted within 5 business days of the trip.

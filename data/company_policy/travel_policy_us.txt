@@ -1,0 +1,12 @@
+US CORPORATE TRAVEL POLICY (FICTIONAL TRAINING DATA)
+=====================================================
+1. Standard Individual Business Ride Limit
+- The standard individual business ride limit in the United States is USD 75 per trip.
+- Standard UberX and Uber Comfort are permitted for individual business travel.
+
+2. Exceeding the Limit
+- Trips exceeding USD 75 require manager approval and a documented business reason.
+- Unapproved excess amounts may not be reimbursed.
+
+3. Eligible Travel Purposes
+- Client visits, conference commutes, inter-office travel, and approved airport transfers.

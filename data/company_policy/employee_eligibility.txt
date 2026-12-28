@@ -1,0 +1,8 @@
+EMPLOYEE ELIGIBILITY POLICY (FICTIONAL TRAINING DATA)
+======================================================
+1. Eligible Employees
+- Full-Time employees in good standing are eligible for corporate travel benefits.
+- Contractors may be eligible only when explicitly approved by their department head.
+
+2. Ineligible Employees
+- Interns and suspended/inactive accounts are not eligible for automated corporate travel reimbursement without VP-level exception.

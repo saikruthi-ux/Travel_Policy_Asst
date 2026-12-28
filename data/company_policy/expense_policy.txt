@@ -1,0 +1,11 @@
+EXPENSE REIMBURSEMENT POLICY (FICTIONAL TRAINING DATA)
+======================================================
+1. Required Information for Reimbursement
+- Official trip receipt (PDF or digital invoice) showing date, time, pickup/drop-off locations, and total fare.
+- Employee ID and Department code.
+- Valid business purpose description.
+- Manager approval screenshot/ID if the fare exceeds standard country limits.
+
+2. Non-Covered Items
+- Personal detours, tips exceeding 15%, and alcohol are not reimbursable.
+- Note: This policy only covers ground ride travel. It does not cover hotel bookings, flight tickets, or rental cars.

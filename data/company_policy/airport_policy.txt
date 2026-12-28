@@ -1,0 +1,12 @@
+AIRPORT TRAVEL POLICY (FICTIONAL TRAINING DATA)
+================================================
+1. Permitted Rides
+- Airport rides are permitted for approved business travel in both India and the US.
+
+2. Late-Night Airport Rides
+- Late-night rides (between 22:00 and 06:00 local time) are allowed for airport transfers and urgent business travel.
+- For safety, employees are encouraged to share trip status with their manager or team.
+
+3. Limits & Approval
+- Standard country trip limits apply (INR 2,000 in India; USD 75 in the US).
+- Any airport trip exceeding the standard limit requires manager approval before reimbursement.

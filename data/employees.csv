@@ -1,0 +1,6 @@
+employee_id,name,country,employee_type,department,eligibility_status
+EMP001,Rhea Kapoor,India,Full-Time,Engineering,Eligible
+EMP002,Aditya Joshi,India,Intern,HR,Not Eligible
+EMP003,Michael Carter,US,Full-Time,Enterprise Sales,Eligible
+EMP004,Pooja Shetty,India,Contractor,Logistics,Needs Approval
+EMP005,Nikhil Bansal,India,Full-Time,Finance,Eligible
